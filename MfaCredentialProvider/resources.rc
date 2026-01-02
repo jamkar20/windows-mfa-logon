@@ -1,0 +1,6 @@
+#include "include\resource.h"
+
+// Bitmaps:
+IDB_TILE_IMAGE      BITMAP      DISCARDABLE "icon.bmp"
+END
+

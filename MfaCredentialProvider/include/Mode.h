@@ -1,0 +1,12 @@
+﻿#pragma once
+
+enum Mode
+{
+    MODE_NO_CHANGE,
+    MODE_GET_CREDENTIAL,
+    MODE_GET_OTP,
+    MODE_AUTOLOGON,
+    MODE_WRONG_PASSWORD,
+    MODE_WRONG_OTP,
+    MODE_CHANGE_PASSWORD
+};
